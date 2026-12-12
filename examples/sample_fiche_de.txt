@@ -1,0 +1,11 @@
+# Deutsches Beispiel: Sprache wird erkannt, deutsche Leitlinien zuerst.
+# Saetze 1-4 korrekt; Saetze 5-7 enthalten absichtliche Fehler.
+
+Bei fehlender Reaktion und auffälliger Atmung sollen Thoraxkompressionen schnell beginnen.
+Bei der Herzdruckmassage beträgt die Drucktiefe 5-6 cm.
+Der Zyklus verbindet 30 Thoraxkompressionen mit 2 Beatmungen.
+Der Richtwert für kristalloide Flüssigkeit bei septischem Schock oder Hypoperfusion durch Sepsis beträgt 30 mL/kg in den ersten 3 Stunden.
+
+Drucktiefe mindestens 7 cm.
+Bei septischem Schock soll die Antibiotikatherapie innerhalb von 6 Stunden erfolgen.
+Der initiale Zielwert des mittleren arteriellen Drucks beträgt 80 mmHg.

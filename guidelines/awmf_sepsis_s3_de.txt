@@ -1,0 +1,13 @@
+SOURCE_NAME: AWMF S3-Leitlinie Sepsis (079-001, Kurzfassung)
+SOURCE_CITATION: S3-Leitlinie Sepsis - Prävention, Diagnose, Therapie und Nachsorge, AWMF-Register 079-001, Kurzfassung 2025.
+SOURCE_URL: https://innovationsfonds.g-ba.de/downloads/projekt-dokumente/717/2025-07-25_S3-Sepsis_Anlage_2_Kurzfassung_Leitlinie.pdf
+RETRIEVED: 2026-12-11
+LANG: de
+
+Bei einem Verdacht auf Sepsis im Erwachsenenalter empfiehlt die Leitlinie, den Laktatwert im Blut zu bestimmen.
+
+Bei septischem Schock ist für den Beginn der intravenösen Antibiotikatherapie ein Zeitfenster von idealerweise 1 Stunde vorgesehen.
+
+Bei durch Sepsis bedingter Hypoperfusion oder septischem Schock gilt für intravenöse kristalloide Flüssigkeit in den ersten 3 Stunden der Richtwert von 30 mL/kg.
+
+Für Erwachsene mit septischem Schock unter Vasopressoren bevorzugt die Leitlinie einen initialen Zielwert des mittleren arteriellen Drucks von 65 mmHg gegenüber höheren Werten.

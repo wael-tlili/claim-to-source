@@ -1,0 +1,15 @@
+SOURCE_NAME: Surviving Sepsis Campaign Hour-1 Bundle
+SOURCE_CITATION: Surviving Sepsis Campaign Hour-1 Bundle: Initial Resuscitation for Sepsis and Septic Shock, Society of Critical Care Medicine and European Society of Intensive Care Medicine, 2019.
+SOURCE_URL: https://sccm.org/SCCM/media/SCCM/PDFs/Surviving-Sepsis-Campaign-Hour-1-Bundle.pdf
+RETRIEVED: 2026-12-11
+LANG: en
+
+In the 2019 bundle, measure lactate at recognition of sepsis or septic shock; if the first level is above 2 mmol/L, repeat the test.
+
+The bundle sequences blood culture sampling before antibiotic administration.
+
+Early antimicrobial treatment in this bundle uses broad-spectrum antibiotics.
+
+The initial fluid criterion is hypotension or a lactate level of 4 mmol/L or higher; the bundle calls for rapid infusion of 30 mL/kg crystalloid.
+
+When hypotension persists during or after fluid administration, the bundle calls for vasopressors with a mean arterial pressure of 65 mm Hg or higher.

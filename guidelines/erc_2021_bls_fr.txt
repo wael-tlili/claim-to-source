@@ -1,0 +1,15 @@
+SOURCE_NAME: ERC Guidelines 2021, Basic Life Support (French translation)
+SOURCE_CITATION: Directives 2021 de l'European Resuscitation Council - Réanimation de base adultes, traduction BRC.
+SOURCE_URL: https://www.brc-rea.be/wp-content/uploads/2021/07/20210725-Reanimation-de-base-adultes.pdf
+RETRIEVED: 2026-12-11
+LANG: fr
+
+Le témoin commence rapidement les compressions thoraciques si la personne ne répond pas et si sa respiration est absente ou anormale.
+
+Pour les compressions thoraciques chez l’adulte, la profondeur visée est d’environ 5 cm, sans dépasser 6 cm.
+
+Le rythme de compression du thorax est de 100 à 120 compressions par minute, en limitant les interruptions.
+
+La RCP conventionnelle chez l’adulte alterne des séries de 30 compressions et 2 insufflations.
+
+Pour délivrer les insufflations, on conseille de ne pas interrompre les compressions thoraciques plus de 10 secondes.

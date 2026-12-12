@@ -1,0 +1,15 @@
+SOURCE_NAME: ERC Guidelines 2021 (Executive Summary)
+SOURCE_CITATION: European Resuscitation Council Guidelines 2021: Executive summary, Resuscitation 161 (2021).
+SOURCE_URL: https://www.resuscitationjournal.com/article/S0300-9572(21)00055-1/fulltext
+RETRIEVED: 2026-12-11
+LANG: en
+
+Suspect cardiac arrest and begin CPR when the person is unresponsive and breathing is abnormal or absent.
+
+For adult CPR, compress the chest to a depth of at least 5 cm, with a maximum depth of 6 cm.
+
+The adult CPR rate is 100-120 compressions per minute; pauses should be brief.
+
+If rescue breaths cannot be provided, adult basic life support uses continuous chest compressions without ventilation.
+
+When adrenaline is used for a shockable cardiac arrest rhythm, ERC places it after 3 defibrillation attempts.

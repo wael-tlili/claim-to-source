@@ -1,0 +1,13 @@
+SOURCE_NAME: AHA 2020 CPR & ECC Guidelines Highlights
+SOURCE_CITATION: Highlights of the 2020 American Heart Association Guidelines for CPR and ECC, American Heart Association, October 2020.
+SOURCE_URL: https://cpr.heart.org/-/media/cpr-files/cpr-guidelines-files/highlights/hghlghts_2020_ecc_guidelines_english.pdf
+RETRIEVED: 2026-12-11
+LANG: en
+
+Adult CPR quality notes: a rate of 100-120 chest compressions per minute with full recoil; the stated minimum depth is 2 inches (5 cm).
+
+For adult shock-refractory VF or pulseless VT, the first amiodarone IV/IO dose is 300 mg and the next bolus is 150 mg.
+
+Adult cardiac arrest with an advanced airway: ventilate at 10 breaths per minute while compressions continue without pause.
+
+Compression-to-ventilation ratio in adult cardiac arrest without an advanced airway: 30:2.

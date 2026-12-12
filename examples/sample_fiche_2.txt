@@ -1,0 +1,13 @@
+# Second example card, mixing ERC 2021 and Surviving Sepsis Campaign 2021 content.
+# Sentences 1-5 follow the guidelines; sentences 6-9 contain deliberate errors.
+
+Begin CPR if the person does not respond and is not breathing normally.
+In adult CPR, the chest compression depth is 5-6 cm.
+Continue chest compressions without pausing if you cannot give rescue breaths.
+For septic shock on vasopressors, target an initial mean arterial pressure of 65 mm Hg.
+For possible septic shock or a high likelihood of sepsis, administer antimicrobials immediately, ideally within 1 hour of recognition.
+
+Compress the chest to a depth of at least 4 cm.
+For a shockable cardiac arrest rhythm, give adrenaline after 5 defibrillation attempts.
+qSOFA should be used as the single screening tool for sepsis and septic shock.
+Procalcitonin should be used together with clinical evaluation to decide when to start antimicrobials in suspected sepsis.

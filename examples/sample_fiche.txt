@@ -1,0 +1,14 @@
+# Example clinical education card (fictional teaching content, written for this demo).
+# Sentences 1-6 follow the public guidelines; sentences 7-9 deliberately contain
+# errors so you can see the checker flag them.
+
+Sepsis, hour one: measure the lactate level as soon as sepsis is recognized, and remeasure it if the initial value is above 2 mmol/L.
+Blood cultures must be obtained before antibiotics are administered.
+Broad-spectrum antibiotics should be administered promptly.
+For hypotension or a lactate of 4 mmol/L or higher, begin rapid administration of 30 mL/kg crystalloid.
+If the patient is still hypotensive during or after fluid resuscitation, apply vasopressors to maintain a mean arterial pressure of 65 mm Hg or higher.
+During adult CPR, perform chest compressions at a rate of 100 to 120 per minute and allow complete chest recoil.
+
+Adult CPR quality: the minimum chest compression depth is 3 inches (7.5 cm).
+The first amiodarone dose for shock-refractory ventricular fibrillation is 600 mg IV.
+Once an advanced airway is in place, ventilate at 20 breaths per minute.

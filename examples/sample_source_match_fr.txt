@@ -1,0 +1,3 @@
+# Teaching example with no seeded error. A source match is not validation.
+Le bilan initial comprend des hémocultures et un dosage du taux de lactate.
+En RCP adulte conventionnelle, le cycle prévoit 30 compressions et 2 insufflations.

@@ -1,0 +1,13 @@
+SOURCE_NAME: ERC Guidelines 2021, Basic Life Support (German translation / GRC)
+SOURCE_CITATION: ERC-Leitlinien 2021, Basismaßnahmen zur Wiederbelebung, deutsche Übersetzung (GRC).
+SOURCE_URL: https://cprguidelines-old.erc.edu/assets/guidelines-translations/BLS_LL_2021.pdf
+RETRIEVED: 2026-12-11
+LANG: de
+
+Wenn eine Person nicht ansprechbar ist und nicht normal atmet, sollen die Thoraxkompressionen möglichst rasch beginnen.
+
+Bei Erwachsenen liegt die empfohlene Drucktiefe zwischen 5 cm und 6 cm.
+
+Die Frequenz der Herzdruckmassage beträgt 100 bis 120 pro Minute; Unterbrechungen sind möglichst kurz zu halten.
+
+Die Kombination aus Thoraxkompressionen und Beatmung erfolgt in Gruppen von 30 Kompressionen und 2 Beatmungen.

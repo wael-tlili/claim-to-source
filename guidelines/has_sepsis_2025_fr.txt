@@ -1,0 +1,9 @@
+SOURCE_NAME: HAS - Sepsis: prise en charge (2025)
+SOURCE_CITATION: Haute Autorité de Santé, Sepsis - recommandations de bonne pratique, janvier 2025, document public.
+SOURCE_URL: https://www.has-sante.fr/upload/docs/application/pdf/2025-02/reco_sepsis.pdf
+RETRIEVED: 2026-12-11
+LANG: fr
+
+À l’hôpital, la HAS préconise de coordonner les premières mesures face au sepsis, si possible dans la première heure.
+
+Les premières mesures hospitalières comprennent des hémocultures avec flacons aérobies et anaérobies et la mesure du taux de lactate.

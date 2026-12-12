@@ -1,0 +1,13 @@
+SOURCE_NAME: Surviving Sepsis Campaign Guidelines 2021
+SOURCE_CITATION: Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021, Intensive Care Medicine 47(11) (PMC8486643).
+SOURCE_URL: https://link.springer.com/article/10.1007/s00134-021-06506-y
+RETRIEVED: 2026-12-11
+LANG: en
+
+The adult guideline recommends against making qSOFA the single screening tool for sepsis or septic shock; it compares this approach with SIRS, NEWS and MEWS.
+
+An initial mean arterial pressure target of 65 mm Hg is preferred to a higher target in adults receiving vasopressors for septic shock.
+
+When an adult has possible septic shock or a high likelihood of sepsis, start antimicrobials immediately; the preferred window is within 1 hour of recognition.
+
+For adults with suspected sepsis or septic shock, SSC suggests against adding procalcitonin to clinical evaluation to decide when to start antimicrobials.

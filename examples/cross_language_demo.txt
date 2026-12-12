@@ -1,0 +1,3 @@
+# Fictional teaching claims, one deliberately out of range.
+Bei der Herzdruckmassage für Erwachsene beträgt die Frequenz 140 Thoraxkompressionen pro Minute.
+La profondeur des compressions thoraciques chez l'adulte est de 5,5 cm.
